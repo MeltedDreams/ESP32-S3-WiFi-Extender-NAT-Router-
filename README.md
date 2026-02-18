@@ -1,4 +1,5 @@
-# ESP32-S3-WiFi-Extender-NAT-Router-
+# EasyExtend S3
+ESP32-S3-WiFi-Extender-NAT-Router
 
 Firmware for ESP32‑S3 that connects to an existing WiFi network (STA) and creates a new WiFi network (AP) for your devices, routing traffic through the uplink using NAT (NAPT).
 
